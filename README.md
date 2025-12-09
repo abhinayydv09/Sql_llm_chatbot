@@ -1,7 +1,7 @@
 # SQL LLM Chatbot
 
-A web application that generates SQL queries from natural language questions using Large Language Models (LLMs).  
-Built with **FastAPI** (backend) and **Streamlit** (frontend), powered by **HuggingFace models**.
+A full-stack web application that generates SQL queries from natural language questions using Large Language Models (LLMs).  
+Built with **FastAPI**,**Streamlit** and **HuggingFace models**, deployed on **Render** and **Streamlit Cloud**.
 
 ---
 
@@ -12,6 +12,7 @@ Built with **FastAPI** (backend) and **Streamlit** (frontend), powered by **Hugg
 - Easy-to-use web interface with Streamlit.
 - Save and load HuggingFace tokens and model settings.
 - Lightweight FastAPI backend for inference.
+- Fully deployed and accessible online.
 
 ---
 ## Project Preview
